@@ -17,48 +17,11 @@ Maintained by **Abinav B** · Instagram: [@abinavh.b](https://www.instagram.com/
 
 ## Screenshots
 
-| Home | Discover | Trending |
+| Home | Library | Search |
 |:---:|:---:|:---:|
-| <img src="screenshots/home.jpg" width="240" alt="Home"/> | <img src="screenshots/discover.jpg" width="240" alt="Discover"/> | <img src="screenshots/trending.jpg" width="240" alt="Trending"/> |
-| **Details** | **Search** | **Library** |
-| <img src="screenshots/details.jpg" width="240" alt="Details"/> | <img src="screenshots/search.jpg" width="240" alt="Search"/> | <img src="screenshots/library.jpg" width="240" alt="Library"/> |
-
-## Build from source
-
-Requirements: JDK 17 or newer, Android SDK (compileSdk 36, targetSdk 35, minSdk 26).
-
-```bash
-./gradlew assembleDebug     # debug APK -> app/build/outputs/apk/debug/
-./gradlew assembleRelease   # release APK -> app/build/outputs/apk/release/
-```
-
-### Optional API keys
-
-Create `local.properties` in the project root (it is gitignored and never committed):
-
-```properties
-sdk.dir=C\:\\path\\to\\Android\\Sdk
-# Optional integrations — leave unset to disable the corresponding feature
-SUBDL_API_KEY=
-TRAKT_CLIENT_ID=
-TRAKT_CLIENT_SECRET=
-SIMKL_CLIENT_ID=
-TMDB_API_KEY=
-FREEKZ_KEY_TOKEN=
-SUPABASE_URL=
-SUPABASE_ANON_KEY=
-GOOGLE_WEB_CLIENT_ID=
-GIFT_RECEIPT_PUBLIC_KEY=
-GIFT_WORKER_BASE_URL=
-STATIC_CATALOG_BASE_URL=
-IS_SIDELOAD_BUILD=true
-```
-
-The app compiles without any of these; features with missing keys simply stay dormant.
-
-### Release signing
-
-`release` currently signs with the debug keystore so a sideload build works out of the box. For a production-signed build, add your own keystore in `app/build.gradle.kts` and keep it out of git.
+| <img src="screenshots/home.jpg" width="240" alt="Home"/> | <img src="screenshots/library.jpg" width="240" alt="Library"/> | <img src="screenshots/search.jpg" width="240" alt="Search"/> |
+| **Trending** | **Details** | **Discover** |
+| <img src="screenshots/trending.jpg" width="240" alt="Trending"/> | <img src="screenshots/details.jpg" width="240" alt="Details"/> | <img src="screenshots/discover.jpg" width="240" alt="Discover"/> |
 
 ## Project layout
 
